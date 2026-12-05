@@ -2,15 +2,16 @@
 
 ## 步骤（网页上操作，约 5 分钟，不需要 git）
 
-仓库是公开的，不需要邀请；GitHub 会自动帮你 fork。
+1. 在邮件或 https://github.com/notifications 里接受 Nuo 的协作者邀请。
+2. 打开本分支：https://github.com/KeepNuo03/expression-token-pruning/tree/shunhan/docs-cost
+3. 点 **Add file → Create new file**，文件名填 `docs/COST.md`（输入 `docs/` 会自动变成文件夹），粘贴下面的内容。
+   点 **Commit changes…**，选 **Commit directly to the `shunhan/docs-cost` branch**，确认提交。
+4. 回到本分支，点开 `TODO.md`，点右上角 **…→ Delete file**，同样提交到本分支。
+5. 页面顶部会出现 **Compare & pull request**，点它，目标选 `main`，点 **Create pull request**。
+6. Nuo 合并后，你就会出现在 Contributors 列表里。
 
-1. 登录你自己的 GitHub 账号，打开 https://github.com/KeepNuo03/expression-token-pruning （停留在 main 分支）。
-2. 点 **Add file → Create new file**，文件名填 `docs/COST.md`（输入 `docs/` 会自动变成文件夹）。
-3. 把下面的内容粘贴进去。
-4. 点 **Commit changes…** → **Propose changes** → **Create pull request**。
-5. Nuo 合并后，你就会出现在 Contributors 列表里。
-
-注意：只新建这一个文件，不要改动其他文件。本 TODO 只是说明，不用管它。
+提交前确认 GitHub 设置里 Keep my email addresses private 不影响计数（网页提交默认算在你的账号名下）。
+注意：只新建这一个文件并删除本 TODO，不要改动其他文件，也不要直接提交到 main。
 
 ## 要新建的文件：docs/COST.md
 
