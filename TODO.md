@@ -1,28 +1,16 @@
 # TODO（Shunhan）：新增 docs/COST.md
 
-## 步骤（约 10 分钟）
+## 步骤（网页上操作，约 5 分钟，不需要 git）
 
-1. 先接受仓库邀请（邮件里），然后：
-   ```
-   git clone https://github.com/KeepNuo03/expression-token-pruning
-   cd expression-token-pruning
-   git checkout shunhan/docs-cost
-   ```
-2. 确认提交邮箱是你 GitHub 账号里验证过的邮箱（否则不算贡献）：
-   ```
-   git config user.name  "你的名字"
-   git config user.email "你在 GitHub 验证过的邮箱"
-   ```
-3. 按下面的要求新建文件，并删除本 TODO 文件。
-4. 提交并推送：
-   ```
-   git add -A
-   git commit -m "Add cost measurement notes"
-   git push origin shunhan/docs-cost
-   ```
-5. 在 GitHub 上从 shunhan/docs-cost 向 main 开 Pull Request，Nuo 合并。
+仓库是公开的，不需要邀请；GitHub 会自动帮你 fork。
 
-注意：只新建下面这一个文件，不要改动其他任何文件，也不要直接推送到 main。
+1. 登录你自己的 GitHub 账号，打开 https://github.com/KeepNuo03/expression-token-pruning （停留在 main 分支）。
+2. 点 **Add file → Create new file**，文件名填 `docs/COST.md`（输入 `docs/` 会自动变成文件夹）。
+3. 把下面的内容粘贴进去。
+4. 点 **Commit changes…** → **Propose changes** → **Create pull request**。
+5. Nuo 合并后，你就会出现在 Contributors 列表里。
+
+注意：只新建这一个文件，不要改动其他文件。本 TODO 只是说明，不用管它。
 
 ## 要新建的文件：docs/COST.md
 
