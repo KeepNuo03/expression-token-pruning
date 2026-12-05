@@ -3,8 +3,21 @@
 `eval/cost.py` measures two quantities on a 96-sample subset (per dataset, four
 visual-token-count quartile bins with 8 samples each).
 
-    CUBLAS_WORKSPACE_CONFIG=:4096:8 python -m eval.cost --model /path/Qwen2.5-VL-7B-Instruct \
-        --samples samples.jsonl --out results/raw/cost.jsonl
+## Run the benchmark
+
+From the repository root, use the Qwen2.5-VL-7B-Instruct checkpoint and
+`samples.jsonl` prepared as described in the [README](../README.md#data).
+The cost script requires a CUDA GPU and the cuBLAS setting shown below.
+
+```bash
+mkdir -p results/raw
+CUBLAS_WORKSPACE_CONFIG=:4096:8 python -m eval.cost --model /path/Qwen2.5-VL-7B-Instruct \
+    --samples samples.jsonl --out results/raw/cost.jsonl
+python -m eval.summarize results/raw/cost.jsonl --out results/my_run
+```
+
+Each run replaces `results/raw/cost.jsonl`. The summary is written to
+`results/my_run/cost.csv`.
 
 Columns of `results/poster_cost.csv`:
 
