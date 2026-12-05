@@ -1,0 +1,206 @@
+{
+ "note": "Expression positions recorded by the original runs (PR-Bench, Qwen2.5-VL-7B tokenizer).",
+ "template": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>{prompt}<|im_end|>\n<|im_start|>assistant\n",
+ "cases": [
+  {
+   "id": "prbench-2359",
+   "expression": "the background worker next to the woman wearing a yellow helmet",
+   "visual_tokens": 2166,
+   "positions": [
+    2190,
+    2191,
+    2192,
+    2193,
+    2194,
+    2195,
+    2196,
+    2197,
+    2198,
+    2199,
+    2200
+   ],
+   "token_ids": [
+    279,
+    4004,
+    11864,
+    1790,
+    311,
+    279,
+    5220,
+    12233,
+    264,
+    13753,
+    31535
+   ]
+  },
+  {
+   "id": "prbench-2966",
+   "expression": "the background worker next to a woman wearing a yellow helmet",
+   "visual_tokens": 2166,
+   "positions": [
+    2190,
+    2191,
+    2192,
+    2193,
+    2194,
+    2195,
+    2196,
+    2197,
+    2198,
+    2199,
+    2200
+   ],
+   "token_ids": [
+    279,
+    4004,
+    11864,
+    1790,
+    311,
+    264,
+    5220,
+    12233,
+    264,
+    13753,
+    31535
+   ]
+  },
+  {
+   "id": "prbench-3239",
+   "expression": "Decorative arrangement with the color of the square plate on the table",
+   "visual_tokens": 2553,
+   "positions": [
+    2577,
+    2578,
+    2579,
+    2580,
+    2581,
+    2582,
+    2583,
+    2584,
+    2585,
+    2586,
+    2587,
+    2588,
+    2589
+   ],
+   "token_ids": [
+    26971,
+    1388,
+    26112,
+    448,
+    279,
+    1894,
+    315,
+    279,
+    9334,
+    11968,
+    389,
+    279,
+    1965
+   ]
+  },
+  {
+   "id": "prbench-3336",
+   "expression": "Decorative arrangement with a color of the square plate on the table",
+   "visual_tokens": 2553,
+   "positions": [
+    2577,
+    2578,
+    2579,
+    2580,
+    2581,
+    2582,
+    2583,
+    2584,
+    2585,
+    2586,
+    2587,
+    2588,
+    2589
+   ],
+   "token_ids": [
+    26971,
+    1388,
+    26112,
+    448,
+    264,
+    1894,
+    315,
+    279,
+    9334,
+    11968,
+    389,
+    279,
+    1965
+   ]
+  },
+  {
+   "id": "prbench-3877",
+   "expression": "A window-side ornament with a desk lamp-like shape",
+   "visual_tokens": 2553,
+   "positions": [
+    2577,
+    2578,
+    2579,
+    2580,
+    2581,
+    2582,
+    2583,
+    2584,
+    2585,
+    2586
+   ],
+   "token_ids": [
+    362,
+    3241,
+    24067,
+    78660,
+    448,
+    264,
+    18010,
+    27962,
+    12681,
+    6083
+   ]
+  },
+  {
+   "id": "prbench-2888",
+   "expression": "the person in a dark suit seated to the right of the group of women",
+   "visual_tokens": 2691,
+   "positions": [
+    2715,
+    2716,
+    2717,
+    2718,
+    2719,
+    2720,
+    2721,
+    2722,
+    2723,
+    2724,
+    2725,
+    2726,
+    2727,
+    2728,
+    2729
+   ],
+   "token_ids": [
+    279,
+    1697,
+    304,
+    264,
+    6319,
+    7781,
+    46313,
+    311,
+    279,
+    1290,
+    315,
+    279,
+    1874,
+    315,
+    3198
+   ]
+  }
+ ]
+}

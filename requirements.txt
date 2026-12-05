@@ -1,0 +1,6 @@
+torch==2.6.0
+transformers==5.3.0
+numpy
+pillow
+pyarrow
+huggingface_hub
