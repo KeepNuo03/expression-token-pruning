@@ -10,7 +10,6 @@
 5. 页面顶部会出现 **Compare & pull request**，点它，目标选 `main`，点 **Create pull request**。
 6. Nuo 合并后，你就会出现在 Contributors 列表里。
 
-提交前确认 GitHub 设置里 Keep my email addresses private 不影响计数（网页提交默认算在你的账号名下）。
 注意：只新建这一个文件并删除本 TODO，不要改动其他文件，也不要直接提交到 main。
 
 ## 要新建的文件：docs/RESULTS.md
